@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/prattss07">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=MSc+Data+Science+%40+PSG+Tech;AI+%26+Machine+Learning+Enthusiast;Data+Analytics+%26+Visualization;Transforming+data+into+intelligent+insights.+✨" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=MSc+Data+Science+at+PSG+Tech;AI+and+Machine+Learning+Enthusiast;Data+Analytics+and+Visualization;Transforming+Data+Into+Actionable+Insights" alt="Typing Animation" />
   </a>
 </div>
 
