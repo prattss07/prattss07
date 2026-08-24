@@ -1,3 +1,6 @@
+Here is the clean, executive version with **all emojis removed** and replaced with sleek, minimalist typography bullet points (`▸`) for a sharp, high-end developer look:
+
+```markdown
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Prathamesh!&fontSize=54&animation=fadeIn&fontAlignY=38&desc=MSc%20Data%20Science%20%40%20PSG%20College%20of%20Technology&descAlignY=51&descAlign=50" width="100%" alt="Header" />
 </div>
@@ -10,7 +13,7 @@
 
 <div align="center">
   <a href="https://linkedin.com/in/prathamesh1146" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:24pd28@psgtech.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=24pd28@psgtech.ac.in" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/prattss07"><img src="https://img.shields.io/github/followers/prattss07?style=for-the-badge&logo=github" alt="GitHub Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=prattss07&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </div>
@@ -19,11 +22,11 @@
 
 ### About Me
 
-- Currently pursuing **Integrated MSc in Data Science** (3rd Year) at **PSG College of Technology, Coimbatore**.
-- Passionate about **Machine Learning (ML)**, **Artificial Intelligence (AI)**, **Data Analytics**, and **Data Visualization**.
-- Constantly exploring new algorithms, extracting patterns through Exploratory Data Analysis (EDA), and writing performant code in **C/C++** & **Python**.
-- Experienced across **Linux** & **Windows** environments with **VS Code**, **Git**, and **SQL**.
-- Always open for collaborations on data science projects and exciting open-source ideas!
+- **Education:** Pursuing **Integrated MSc in Data Science** (3rd Year) at **PSG College of Technology, Coimbatore**.
+- **Areas of Focus:** Machine Learning, Artificial Intelligence, Data Analytics, and Data Visualization.
+- **Technical Capabilities:** Constructing predictive ML models, conducting Exploratory Data Analysis (EDA), and writing performant code in **C/C++** and **Python**.
+- **Development Environment:** Experienced across **Linux** and **Windows** environments utilizing **VS Code**, **Git**, and **SQL**.
+- **Collaboration:** Open for research discussions, data science collaborations, and open-source contributions.
 
 ---
 
@@ -64,11 +67,12 @@
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | Machine Learning regression model & exploratory data visualization pipeline predicting healthcare insurance charges based on demographics and lifestyle factors. | [View Repo](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor) |
-| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | Lightweight terminal-based security and system monitoring utility built in C with an interactive `ncurses` UI for Linux environments. | [View Repo](https://github.com/prattss07/LiteGuard) |
+| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | Machine Learning regression model and exploratory data analytics pipeline predicting healthcare insurance charges based on demographics and lifestyle factors. | [View Repo](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor) |
+| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | Lightweight terminal-based system monitoring and security utility built in C with an interactive `ncurses` UI for Linux environments. | [View Repo](https://github.com/prattss07/LiteGuard) |
 
 ---
 
 <div align="center">
-  <sub>⭐ <i>Feel free to explore my repositories, open an issue, or connect for collaborations!</i></sub>
+  <sub>Feel free to explore my repositories, open an issue, or connect for collaborations.</sub>
 </div>
+```
