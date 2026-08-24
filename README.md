@@ -1,6 +1,3 @@
-Here is the clean, executive version with **all emojis removed** and replaced with sleek, minimalist typography bullet points (`▸`) for a sharp, high-end developer look:
-
-```markdown
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Prathamesh!&fontSize=54&animation=fadeIn&fontAlignY=38&desc=MSc%20Data%20Science%20%40%20PSG%20College%20of%20Technology&descAlignY=51&descAlign=50" width="100%" alt="Header" />
 </div>
@@ -75,4 +72,3 @@ Here is the clean, executive version with **all emojis removed** and replaced wi
 <div align="center">
   <sub>Feel free to explore my repositories, open an issue, or connect for collaborations.</sub>
 </div>
-```
