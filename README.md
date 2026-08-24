@@ -19,11 +19,11 @@
 
 ### About Me
 
-- 🎓 Currently pursuing **Integrated MSc in Data Science** (3rd Year) at **PSG College of Technology, Coimbatore**.
-- 🤖 Passionate about **Machine Learning (ML)**, **Artificial Intelligence (AI)**, **Data Analytics**, and **Data Visualization**.
-- 💡 Constantly exploring new algorithms, extracting patterns through Exploratory Data Analysis (EDA), and writing performant code in **C/C++** & **Python**.
-- 💻 Experienced across **Linux** & **Windows** environments with **VS Code**, **Git**, and **SQL**.
-- 🤝 Always open for collaborations on data science projects and exciting open-source ideas!
+- Currently pursuing **Integrated MSc in Data Science** (3rd Year) at **PSG College of Technology, Coimbatore**.
+- Passionate about **Machine Learning (ML)**, **Artificial Intelligence (AI)**, **Data Analytics**, and **Data Visualization**.
+- Constantly exploring new algorithms, extracting patterns through Exploratory Data Analysis (EDA), and writing performant code in **C/C++** & **Python**.
+- Experienced across **Linux** & **Windows** environments with **VS Code**, **Git**, and **SQL**.
+- Always open for collaborations on data science projects and exciting open-source ideas!
 
 ---
 
