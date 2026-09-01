@@ -21,7 +21,7 @@
 
 - **Education:** Pursuing **Integrated MSc in Data Science** (3rd Year) at **PSG College of Technology, Coimbatore**.
 - **Areas of Focus:** Machine Learning, Artificial Intelligence, Data Analytics, and Data Visualization.
-- **Technical Capabilities:** Constructing predictive ML models, conducting Exploratory Data Analysis (EDA), and writing performant code in **C/C++** and **Python**.
+- **Technical Capabilities:** Constructing predictive ML pipelines, conducting Exploratory Data Analysis (EDA), and writing performant code in **C/C++** and **Python**.
 - **Development Environment:** Experienced across **Linux** and **Windows** environments utilizing **VS Code**, **Git**, and **SQL**.
 - **Collaboration:** Open for research discussions, data science collaborations, and open-source contributions.
 
@@ -62,24 +62,13 @@
 
 ### Highlighted Projects
 
-<div align="center">
-
-  <a href="https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=prattss07&repo=Data-Visualiation-Insurance-cost-predictor&theme=tokyonight&hide_border=true" alt="Insurance Cost Predictor" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/prattss07/LiteGuard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=prattss07&repo=LiteGuard&theme=tokyonight&hide_border=true" alt="LiteGuard" />
-  </a>
-
-</div>
-
-<br>
-
-| Project | Live Metrics | Tech Stack |
+<!-- PINNED_START -->
+| Project | Description | Link |
 | :--- | :--- | :--- |
-| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | <img src="https://img.shields.io/github/stars/prattss07/Data-Visualiation-Insurance-cost-predictor?style=flat-square&logo=github" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/prattss07/Data-Visualiation-Insurance-cost-predictor?style=flat-square" alt="Last Commit" /> | `Python` `Scikit-Learn` `Pandas` `Matplotlib` |
-| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | <img src="https://img.shields.io/github/stars/prattss07/LiteGuard?style=flat-square&logo=github" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/prattss07/LiteGuard?style=flat-square" alt="Last Commit" /> | `C` `Linux` `ncurses` |
+| **[Fraud Detection & Risk Scoring](https://github.com/prattss07/Fraud-Detection-with-Risk-Scoring)** | Real-time fraud detection and risk scoring system featuring an ensemble ML pipeline (Isolation Forest, Random Forest, XGBoost) with calibrated 0–100 risk scoring and factor attribution. | [View Repo](https://github.com/prattss07/Fraud-Detection-with-Risk-Scoring) |
+| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | Machine Learning regression model and exploratory data analytics pipeline predicting healthcare insurance charges based on demographics and lifestyle factors. | [View Repo](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor) |
+| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | Lightweight terminal-based system monitoring and security utility built in C with an interactive `ncurses` UI for Linux environments. | [View Repo](https://github.com/prattss07/LiteGuard) |
+<!-- PINNED_END -->
 
 ---
 
