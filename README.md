@@ -62,10 +62,24 @@
 
 ### Highlighted Projects
 
-| Project | Description | Link |
+<div align="center">
+
+  <a href="https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=prattss07&repo=Data-Visualiation-Insurance-cost-predictor&theme=tokyonight&hide_border=true" alt="Insurance Cost Predictor" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/prattss07/LiteGuard">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=prattss07&repo=LiteGuard&theme=tokyonight&hide_border=true" alt="LiteGuard" />
+  </a>
+
+</div>
+
+<br>
+
+| Project | Live Metrics | Tech Stack |
 | :--- | :--- | :--- |
-| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | Machine Learning regression model and exploratory data analytics pipeline predicting healthcare insurance charges based on demographics and lifestyle factors. | [View Repo](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor) |
-| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | Lightweight terminal-based system monitoring and security utility built in C with an interactive `ncurses` UI for Linux environments. | [View Repo](https://github.com/prattss07/LiteGuard) |
+| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | <img src="https://img.shields.io/github/stars/prattss07/Data-Visualiation-Insurance-cost-predictor?style=flat-square&logo=github" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/prattss07/Data-Visualiation-Insurance-cost-predictor?style=flat-square" alt="Last Commit" /> | `Python` `Scikit-Learn` `Pandas` `Matplotlib` |
+| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | <img src="https://img.shields.io/github/stars/prattss07/LiteGuard?style=flat-square&logo=github" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/prattss07/LiteGuard?style=flat-square" alt="Last Commit" /> | `C` `Linux` `ncurses` |
 
 ---
 
