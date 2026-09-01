@@ -62,13 +62,11 @@
 
 ### Highlighted Projects
 
-<!-- PINNED_START -->
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| **[Fraud Detection & Risk Scoring](https://github.com/prattss07/Fraud-Detection-with-Risk-Scoring)** | Real-time fraud detection and risk scoring system featuring an ensemble ML pipeline (Isolation Forest, Random Forest, XGBoost) with calibrated 0–100 risk scoring and factor attribution. | [View Repo](https://github.com/prattss07/Fraud-Detection-with-Risk-Scoring) |
-| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | Machine Learning regression model and exploratory data analytics pipeline predicting healthcare insurance charges based on demographics and lifestyle factors. | [View Repo](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor) |
-| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | Lightweight terminal-based system monitoring and security utility built in C with an interactive `ncurses` UI for Linux environments. | [View Repo](https://github.com/prattss07/LiteGuard) |
-<!-- PINNED_END -->
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **[Fraud Detection & Risk Scoring](https://github.com/prattss07/Fraud-Detection-with-Risk-Scoring)** | Real-time fraud detection and risk scoring system featuring an ensemble ML pipeline (Isolation Forest, Random Forest, XGBoost) with calibrated 0–100 risk scoring. | `Python` `XGBoost` `Scikit-Learn` `Pandas` | [View Repo](https://github.com/prattss07/Fraud-Detection-with-Risk-Scoring) |
+| **[Insurance Cost Predictor & EDA](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor)** | Machine Learning regression model and exploratory data analytics pipeline predicting healthcare insurance charges based on demographics and lifestyle factors. | `Python` `Scikit-Learn` `Pandas` `Matplotlib` | [View Repo](https://github.com/prattss07/Data-Visualiation-Insurance-cost-predictor) |
+| **[LiteGuard](https://github.com/prattss07/LiteGuard)** | Lightweight terminal-based system monitoring and security utility built in C with an interactive `ncurses` UI for Linux environments. | `C` `Linux` `ncurses` | [View Repo](https://github.com/prattss07/LiteGuard) |
 
 ---
 
